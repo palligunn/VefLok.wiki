@@ -8,10 +8,10 @@ forritið virkar eins og það á að gera nema að það er eitthvað að herok
 
 heroku:https://veflokaverk.herokuapp.com/
 
-##um forritið
+## um forritið
 þetta forrit opnar vefsíðu með verkefnalista og notar: 'python, html, css, sql og smá javascript'. botle er notað til þess að keyra serverinn og skilar frá sér skjölum með html kóðum (templates), þessi skjöl ná síðan í stillingar úr css stílsíðu sem býr til vefinn
 
-##tæknilegar upplýsingar
+## tæknilegar upplýsingar
 skjalið "create-db.py" býr til database sem app.py notar síðan til að ná í upplýsingar eða bæta við, einnig er hægt að uppfæra eða breyta skjalinu með síðunni.
 
 ## Verkaskipting
