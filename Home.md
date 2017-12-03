@@ -1,4 +1,4 @@
-Velkominn í Vef lokaverkefni
+# Velkominn í Vef lokaverkefni
 
 Bryngeir og Páll
 
